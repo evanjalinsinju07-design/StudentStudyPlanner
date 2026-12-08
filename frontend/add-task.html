@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Add a task | StudyMate</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/app.js" defer></script>
+  <script src="/js/tasks.js" defer></script>
+</head>
+<body data-page="add-task">
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main-content">
+      <header class="topbar" id="topbar"></header>
+      <section class="page-content narrow-content">
+        <div class="page-heading"><div><p class="eyebrow">PLAN YOUR NEXT SESSION</p><h1>Add a task</h1><p class="muted">Break your goals into clear, manageable steps.</p></div><a class="text-link" href="/my-tasks.html">&larr; My tasks</a></div>
+        <form class="panel task-form" id="add-task-form" novalidate>
+          <div class="form-grid">
+            <div class="form-field form-span"><label for="task-title">Task title</label><input id="task-title" name="title" type="text" maxlength="120" placeholder="e.g. Review chapter 4 notes" required></div>
+            <div class="form-field"><label for="task-subject">Subject</label><select id="task-subject" name="subject" required><option value="">Choose a subject</option></select></div>
+            <div class="form-field"><label for="task-due">Due date and time</label><input id="task-due" name="dueDate" type="datetime-local" required></div>
+            <div class="form-field"><label for="task-priority">Priority</label><select id="task-priority" name="priority"><option value="medium">Medium</option><option value="high">High</option><option value="low">Low</option></select></div>
+            <div class="form-field"><label for="task-status">Status</label><select id="task-status" name="status"><option value="pending">Pending</option><option value="completed">Completed</option></select></div>
+            <div class="form-field form-span"><label for="task-description">Description <span class="optional">(optional)</span></label><textarea id="task-description" name="description" rows="5" maxlength="1000" placeholder="Add a few details to help you get started..."></textarea></div>
+          </div>
+          <p class="form-message" id="task-form-message" role="alert" aria-live="polite"></p>
+          <div class="form-actions"><button class="button button-secondary" type="reset">Reset</button><button class="button button-primary" type="submit">Save task <span aria-hidden="true">&rarr;</span></button></div>
+        </form>
+      </section>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+</body>
+</html>

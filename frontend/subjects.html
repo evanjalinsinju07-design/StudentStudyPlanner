@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Subjects | StudyMate</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/app.js" defer></script>
+  <script src="/js/subjects.js" defer></script>
+</head>
+<body data-page="subjects">
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main-content">
+      <header class="topbar" id="topbar"></header>
+      <section class="page-content narrow-content">
+        <div class="page-heading">
+          <div><p class="eyebrow">ORGANIZE YOUR LEARNING</p><h1>Subjects</h1><p class="muted">Manage the subjects connected to your study plan.</p></div>
+        </div>
+        <form class="panel subject-form" id="subject-form" novalidate>
+          <div class="form-field"><label for="subject-name">Add a subject</label><input id="subject-name" name="name" maxlength="60" placeholder="e.g. Mathematics" required></div>
+          <p class="form-message" id="subject-message" role="alert" aria-live="polite"></p>
+          <div class="form-actions"><button class="button button-primary" type="submit">Add subject</button></div>
+        </form>
+        <section class="panel subjects-panel">
+          <div class="panel-heading"><div><p class="eyebrow">YOUR COURSEWORK</p><h2>My subjects</h2></div><span class="subject-count" id="subject-count"></span></div>
+          <div id="subjects-list" class="subjects-list" aria-live="polite"></div>
+        </section>
+      </section>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+  <dialog class="edit-dialog subject-dialog" id="subject-dialog">
+    <form id="edit-subject-form" novalidate>
+      <div class="dialog-heading"><div><p class="eyebrow">UPDATE YOUR COURSEWORK</p><h2>Edit subject</h2></div><button class="icon-button" type="button" id="close-subject-edit" aria-label="Close dialog">&times;</button></div>
+      <input type="hidden" name="id">
+      <div class="form-field"><label for="edit-subject-name">Subject name</label><input id="edit-subject-name" name="name" maxlength="60" required></div>
+      <p class="form-message" id="edit-subject-message" role="alert" aria-live="polite"></p>
+      <div class="form-actions"><button class="button button-secondary" type="button" id="cancel-subject-edit">Cancel</button><button class="button button-primary" type="submit">Save changes</button></div>
+    </form>
+  </dialog>
+</body>
+</html>

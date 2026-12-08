@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10182B">
+  <title>Sign in | StudyMate</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/login.js" defer></script>
+</head>
+<body class="login-page">
+  <main class="login-layout">
+    <section class="login-intro">
+      <a class="brand brand-large" href="/" aria-label="StudyMate home"><span class="brand-mark">S</span><span>StudyMate</span></a>
+      <div class="intro-copy">
+        <p class="eyebrow">YOUR FOCUS, IN MOTION</p>
+        <h1>Make room for<br>your next big idea.</h1>
+        <p>Bring your coursework, deadlines and progress into one calm, clear space.</p>
+      </div>
+      <p class="login-footnote">A little structure goes a long way.</p>
+    </section>
+    <section class="login-panel">
+      <form class="login-card" id="login-form" novalidate>
+        <p class="eyebrow">WELCOME BACK</p>
+        <h2>Sign in to StudyMate</h2>
+        <p class="muted">Pick up right where you left off.</p>
+        <div class="form-field">
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" autocomplete="username" placeholder="Your username" required maxlength="24" value="student">
+        </div>
+        <div class="form-field">
+          <label for="password">Password</label>
+          <div class="password-field">
+            <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Your password" required maxlength="128">
+            <button type="button" class="password-toggle" id="password-toggle" aria-label="Show password">Show</button>
+          </div>
+        </div>
+        <p class="form-message" id="login-message" role="alert" aria-live="polite"></p>
+        <button class="button button-primary button-wide" id="login-submit" type="submit">Sign in <span aria-hidden="true">&rarr;</span></button>
+        <p class="login-demo">Demo account: <strong>student</strong> <span>&middot;</span> <strong>study@123</strong></p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
